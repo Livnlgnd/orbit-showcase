@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orbit — White-Label Creator Membership Platform</title>
+    <meta name="description" content="A complete white-label Patreon-style platform: Next.js storefront and admin, Fastify API, Stripe memberships, and Expo apps for iOS and Android. One config, every surface." />
+    <meta name="theme-color" content="#0A0A0F" />
+    <meta property="og:title" content="Orbit — Build your community. Monetize what you create." />
+    <meta property="og:description" content="White-label creator memberships, gated content, Stripe payments and native iOS/Android apps. A complete source-code kit." />
+    <meta property="og:image" content="./assets/og.png" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="Orbit home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="logo-g" x1="4" y1="4" x2="36" y2="36"><stop stop-color="#FF4D67"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+              <rect width="40" height="40" rx="12" fill="url(#logo-g)"/>
+              <circle cx="20" cy="20" r="9.5" stroke="white" stroke-width="2.5"/>
+              <circle cx="20" cy="20" r="3.2" fill="white"/>
+              <circle cx="31.5" cy="20" r="2.2" fill="white" fill-opacity=".85"/>
+            </svg>
+          </span>
+          <span>Orbit</span>
+        </a>
+        <nav class="nav-links" id="nav-links" aria-label="Main">
+          <a href="#features">Features</a>
+          <a href="#tour">Product tour</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#stack">Stack</a>
+          <a href="#quickstart">Quick start</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="#screenshots">See it live</a>
+          <a class="btn btn-primary" href="#buy">Get the kit</a>
+          <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-glow glow-a"></div>
+        <div class="hero-glow glow-b"></div>
+        <div class="grid-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="dot"></span> White-label creator membership platform</div>
+            <h1>Build your <span class="grad">community.</span><br />Monetize what <span class="grad">you create.</span></h1>
+            <p class="lede">
+              A complete, production-ready Patreon alternative you own: storefront, Creator Studio, Super Admin, Stripe payments, gated content and real iOS + Android apps. Rebrand every surface from one config file.
+            </p>
+            <div class="badges">
+              <span><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg> iOS app</span>
+              <span><svg viewBox="0 0 24 24"><path d="m7 4 13 8-13 8V4Z"/></svg> Android app</span>
+              <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg> Web admin</span>
+              <span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m8 9 2 2-2 2M13 15h3"/></svg> REST API</span>
+            </div>
+            <div class="hero-actions">
+              <a href="#screenshots" class="btn btn-primary btn-lg">Explore the screenshots <span aria-hidden="true">→</span></a>
+              <a href="#quickstart" class="btn btn-secondary btn-lg">Run it in 5 minutes</a>
+            </div>
+            <div class="stack-line"><span>Built with</span> Expo <i></i> Next.js <i></i> Fastify <i></i> Prisma <i></i> Stripe</div>
+          </div>
+          <div class="hero-visual">
+            <div class="browser-card tilt">
+              <div class="browser-bar"><span></span><span></span><span></span><div class="url">app.orbit.example</div></div>
+              <img src="./assets/04-web-creator-page.png" alt="Orbit creator storefront with membership tiers and a gated feed" width="1600" height="900" />
+            </div>
+            <div class="float-card float-mrr">
+              <div class="float-label">Creator MRR</div>
+              <div class="float-value">$15,047</div>
+              <div class="float-up">↑ 18.4% this month</div>
+            </div>
+            <div class="float-card float-members">
+              <div class="avatar-row">
+                <span class="av av1">SR</span><span class="av av2">DP</span><span class="av av3">AO</span><span class="av av4">+1.4k</span>
+              </div>
+              <div class="float-label">Active members</div>
+            </div>
+          </div>
+        </div>
+        <div class="stats container">
+          <div><strong>$15k</strong><span>seeded monthly MRR</span></div>
+          <div><strong>1,200+</strong><span>demo members</span></div>
+          <div><strong>8,100+</strong><span>transactions generated</span></div>
+          <div><strong>1 file</strong><span>rebrands every surface</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <span class="kicker">Everything included</span>
+            <h2>A real membership business, not a link-in-bio.</h2>
+            <p>Storefront, gating, payments, analytics, moderation, payouts and native apps — all in one source kit, all under your brand.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature">
+              <span class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+              <h3>Tier-gated content</h3>
+              <p>Public, members-only and VIP posts. Galleries, video, audio, PDFs, polls and PPV — with access enforced by the API.</p>
+            </article>
+            <article class="feature">
+              <span class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+              <h3>Recurring payments</h3>
+              <p>Stripe Checkout subscriptions, tips and one-time unlocks. Signed webhooks handle renewals, failures and cancellations.</p>
+            </article>
+            <article class="feature">
+              <span class="icon"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-5 3 3 5-7"/></svg></span>
+              <h3>Creator analytics</h3>
+              <p>MRR, churn, ARPU, tier mix, subscriber growth and a complete transaction ledger — no spreadsheets.</p>
+            </article>
+            <article class="feature">
+              <span class="icon"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></svg></span>
+              <h3>iOS + Android</h3>
+              <p>One Expo codebase with native tabs, tier checkout, gated viewer, messages and a creator quick-post modal.</p>
+            </article>
+            <article class="feature">
+              <span class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></span>
+              <h3>White-label everywhere</h3>
+              <p>One brand config changes names, colours, fees, feature flags, bundle IDs, icons and CSS across every client.</p>
+            </article>
+            <article class="feature">
+              <span class="icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <h3>Super Admin console</h3>
+              <p>Platform GMV, fee tracking, creator approvals, moderation, payout management and runtime site settings.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tour" id="tour">
+        <div class="container">
+          <div class="section-head">
+            <span class="kicker">Product tour</span>
+            <h2>Every surface a creator business needs.</h2>
+          </div>
+
+          <div class="tour-row">
+            <div class="tour-copy">
+              <span class="tag">Web storefront</span>
+              <h3>A creator page that converts.</h3>
+              <p>Banner art, bio, social proof, three tier cards and a filterable feed. Locked posts show just enough to make the upgrade obvious.</p>
+              <ul class="checklist">
+                <li>Free / Supporter / VIP tiers</li>
+                <li>Image galleries, audio, video, files and polls</li>
+                <li>PPV unlocks, tips, likes and comments</li>
+                <li>Fully responsive, mobile-first layout</li>
+              </ul>
+            </div>
+            <button class="shot" data-full="./assets/04-web-creator-page.png" aria-label="Open creator page screenshot">
+              <img src="./assets/04-web-creator-page.png" alt="Orbit creator storefront with tiers and gated feed" />
+            </button>
+          </div>
+
+          <div class="tour-row reverse">
+            <div class="tour-copy">
+              <span class="tag">Creator Studio</span>
+              <h3>The back office, minus the busywork.</h3>
+              <p>MRR growth charts, active patron list, tier mix and a rich-text composer with tier gating and PPV pricing — all in the same screen creators open every morning.</p>
+              <ul class="checklist">
+                <li>Revenue, churn and subscriber analytics</li>
+                <li>Subscriber CRM with filters</li>
+                <li>Payout balance and request flow</li>
+                <li>Profile, theme and brand settings</li>
+              </ul>
+            </div>
+            <button class="shot" data-full="./assets/05-creator-studio-dashboard.png" aria-label="Open creator studio screenshot">
+              <img src="./assets/05-creator-studio-dashboard.png" alt="Creator Studio with MRR chart, active patrons and gated post composer" />
+            </button>
+          </div>
+
+          <div class="tour-row">
+            <div class="tour-copy">
+              <span class="tag">Super Admin</span>
+              <h3>Run the whole platform.</h3>
+              <p>GMV and platform fee tracking, creator approvals, payout management, moderation and white-label settings — with the exact Stripe events that drove each number.</p>
+              <ul class="checklist">
+                <li>Approvals, featured and suspend controls</li>
+                <li>Moderation queue with keep/dismiss</li>
+                <li>Payout approve / mark paid / reject</li>
+                <li>Webhook delivery log</li>
+              </ul>
+            </div>
+            <button class="shot" data-full="./assets/06-super-admin-console.png" aria-label="Open admin console screenshot">
+              <img src="./assets/06-super-admin-console.png" alt="Super Admin console with GMV, approvals, payouts and settings" />
+            </button>
+          </div>
+
+          <div class="tour-row reverse">
+            <div class="tour-copy">
+              <span class="tag">Native apps</span>
+              <h3>In their pocket, not in a browser.</h3>
+              <p>Expo Router with NativeWind: Feed, Explore, Notifications, Messages and Profile. Native tier checkout, gated audio/video, live comments and a quick-post modal for creators.</p>
+              <ul class="checklist">
+                <li>iOS + Android from one codebase</li>
+                <li>SecureStore sessions, EAS build profiles</li>
+                <li>Tier checkout and PPV unlock flows</li>
+                <li>VIP direct messages</li>
+              </ul>
+            </div>
+            <div class="shot-pair">
+              <button class="shot" data-full="./assets/02-mobile-creator-profile-and-feed.png" aria-label="Open mobile profile screenshot">
+                <img src="./assets/02-mobile-creator-profile-and-feed.png" alt="iOS creator profile and Android member feed" />
+              </button>
+              <button class="shot" data-full="./assets/03-mobile-checkout-and-media.png" aria-label="Open mobile checkout screenshot">
+                <img src="./assets/03-mobile-checkout-and-media.png" alt="Native membership checkout and unlocked VIP audio post" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shots-section" id="screenshots">
+        <div class="container">
+          <div class="section-head center">
+            <span class="kicker">Included marketing assets</span>
+            <h2>Six production-ready screenshots.</h2>
+            <p>Every image is 1600 × 900, captured from the seeded app with Playwright. Use them in your listing, landing page or ads — then regenerate them with your own branding.</p>
+          </div>
+          <div class="shots-grid">
+            <button class="shot-card wide" data-full="./assets/01-hero-showcase.png">
+              <img src="./assets/01-hero-showcase.png" alt="Orbit hero showcase" />
+              <span>01 · Hero showcase</span>
+            </button>
+            <button class="shot-card" data-full="./assets/02-mobile-creator-profile-and-feed.png">
+              <img src="./assets/02-mobile-creator-profile-and-feed.png" alt="Mobile creator profile and feed" />
+              <span>02 · Mobile profile & feed</span>
+            </button>
+            <button class="shot-card" data-full="./assets/03-mobile-checkout-and-media.png">
+              <img src="./assets/03-mobile-checkout-and-media.png" alt="Mobile checkout and unlocked media" />
+              <span>03 · Checkout & exclusive media</span>
+            </button>
+            <button class="shot-card wide" data-full="./assets/04-web-creator-page.png">
+              <img src="./assets/04-web-creator-page.png" alt="Desktop creator page" />
+              <span>04 · Web creator storefront</span>
+            </button>
+            <button class="shot-card wide" data-full="./assets/05-creator-studio-dashboard.png">
+              <img src="./assets/05-creator-studio-dashboard.png" alt="Creator studio dashboard" />
+              <span>05 · Creator Studio</span>
+            </button>
+            <button class="shot-card wide" data-full="./assets/06-super-admin-console.png">
+              <img src="./assets/06-super-admin-console.png" alt="Super admin console" />
+              <span>06 · Super Admin Console</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <div class="container split">
+          <div>
+            <span class="kicker">Under the hood</span>
+            <h2>A stack buyers can actually deploy.</h2>
+            <p>No exotic services, no locked-in SaaS. TypeScript end to end, one shared API client, PostgreSQL in production and zero-config SQLite for local testing.</p>
+            <div class="tech-pills">
+              <span>TypeScript</span><span>Next.js 15</span><span>Fastify 5</span><span>Prisma 6</span><span>PostgreSQL</span><span>SQLite</span><span>Stripe</span><span>Expo 53</span><span>NativeWind</span><span>Docker</span><span>Playwright</span>
+            </div>
+            <div class="mini-stats">
+              <div><strong>1,200+</strong><span>seeded members</span></div>
+              <div><strong>48</strong><span>rich demo posts</span></div>
+              <div><strong>19</strong><span>data models</span></div>
+            </div>
+          </div>
+          <div class="code-card">
+            <div class="code-head"><span>config/brand.config.ts</span><span class="pill">single source</span></div>
+            <pre><code><span class="c">export const</span> brand = {
+  appName: <span class="s">"Orbit"</span>,
+  tagline: <span class="s">"Build your community…"</span>,
+  supportEmail: <span class="s">"support@orbit.example"</span>,
+  currency: { code: <span class="s">"USD"</span>, symbol: <span class="s">"$"</span> },
+  platformFeePercent: <span class="n">8</span>,
+  colors: {
+    primary: <span class="s">"#FF4D67"</span>,
+    accent:  <span class="s">"#8B5CF6"</span>,
+  },
+  features: {
+    web:    { creatorStudio: <span class="n">true</span>, superAdmin: <span class="n">true</span> },
+    mobile: { nativeCheckout: <span class="n">true</span>, messages: <span class="n">true</span> },
+    api:    { stripeCheckout: <span class="n">true</span>, s3Storage: <span class="n">false</span> },
+  },
+  mobile: {
+    iosBundleId: <span class="s">"com.orbit.creatorhub"</span>,
+    androidPackage: <span class="s">"com.orbit.creatorhub"</span>,
+  },
+};</code></pre>
+            <div class="code-foot"><code>npm run brand:sync</code> → web · api · iOS · Android</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section quickstart" id="quickstart">
+        <div class="container">
+          <div class="section-head center">
+            <span class="kicker">Five-minute setup</span>
+            <h2>Clone. Seed. Launch.</h2>
+            <p>SQLite locally, PostgreSQL in production. No external services required to see the whole platform.</p>
+          </div>
+          <div class="quick-grid">
+            <div class="step">
+              <span class="step-num">01</span>
+              <h3>Install & seed</h3>
+              <div class="terminal">
+                <button class="copy" data-copy="npm install
+npm run setup:local">Copy</button>
+                <pre><code><span class="prompt">$</span> npm install
+<span class="prompt">$</span> npm run setup:local</code></pre>
+              </div>
+              <p>Installs the monorepo, generates the SQLite client, creates the database and seeds 1,200+ members.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">02</span>
+              <h3>Run the platform</h3>
+              <div class="terminal">
+                <button class="copy" data-copy="npm run dev">Copy</button>
+                <pre><code><span class="prompt">$</span> npm run dev
+<span class="out">web  → http://localhost:3600</span>
+<span class="out">api  → http://localhost:4600/docs</span></code></pre>
+              </div>
+              <p>Web, admin, Studio and API all start together. Mobile runs separately with <code>npm run dev:mobile</code>.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">03</span>
+              <h3>Sign in as anyone</h3>
+              <div class="demo-table">
+                <div><span>Member</span><code>priya@orbit.example</code></div>
+                <div><span>Creator</span><code>lena@orbit.example</code></div>
+                <div><span>Super admin</span><code>admin@orbit.example</code></div>
+              </div>
+              <p>Password for all demo accounts: <code>Password123!</code> Stripe runs in mock mode by default.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section included">
+        <div class="container split">
+          <div>
+            <span class="kicker">The package</span>
+            <h2>Source code, seed data, docs and marketing assets.</h2>
+            <p>Everything is organised as a clean monorepo. Buyers get a working product, not a starting point full of TODOs.</p>
+            <ul class="checklist">
+              <li>Full API with Swagger docs and Postgres migrations</li>
+              <li>Next.js App Router web app + Creator Studio + Super Admin</li>
+              <li>Expo iOS/Android app with EAS build profiles</li>
+              <li>SQLite + PostgreSQL schemas and a deterministic seeder</li>
+              <li>Docker Compose, Dockerfiles and `.env.example`</li>
+              <li>Six 1600×900 screenshots and Playwright capture script</li>
+              <li>White-label README, commercial license and rebrand checklist</li>
+            </ul>
+          </div>
+          <div class="file-tree">
+<pre><code>orbit/
+├─ config/
+│  └─ brand.config.ts        <span>← rebrand here</span>
+├─ apps/
+│  ├─ api/                   Fastify · Prisma · Stripe
+│  ├─ web/                   Next.js · Studio · Admin
+│  └─ mobile/                Expo · iOS · Android
+├─ packages/
+│  └─ shared/                types · API client
+├─ marketing-assets/         6 PNGs · capture.mjs
+├─ site/                     this showcase
+├─ docker-compose.yml
+├─ README.md
+└─ LICENSE.md</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <span class="kicker">Questions</span>
+            <h2>What buyers usually ask.</h2>
+          </div>
+          <div class="faq-list">
+            <details open>
+              <summary>Is this a real, working app or a UI mockup?</summary>
+              <p>It's a working platform. The seeded demo runs end to end: authentication, memberships, gated media, tips, PPV unlocks, comments, messages, analytics, moderation, payouts and a mock checkout are all wired to the API. The screenshots are captured from that running app.</p>
+            </details>
+            <details>
+              <summary>Do I need Stripe keys to try it?</summary>
+              <p>No. <code>MOCK_PAYMENTS=true</code> is the default. The complete purchase flow works locally; add Stripe keys and a webhook secret when you're ready to take live payments.</p>
+            </details>
+            <details>
+              <summary>Can I rebrand the mobile apps too?</summary>
+              <p>Yes. App name, slug, scheme, bundle IDs, version, colours and icons all come from the same brand config and the generated Expo metadata. Run <code>npm run brand:sync</code> and <code>npm run assets:generate</code>, then build with EAS.</p>
+            </details>
+            <details>
+              <summary>What about App Store in-app purchase rules?</summary>
+              <p>The native checkout screen is isolated. The demo uses a clearly labelled mock / Stripe hosted flow. For production iOS distribution, swap that screen to StoreKit 2 or RevenueCat — no other screen needs to change.</p>
+            </details>
+            <details>
+              <summary>Can I run it for clients?</summary>
+              <p>Yes. The commercial license allows unlimited client deployments and rebrands. You may not resell the source code itself as a template or competing kit.</p>
+            </details>
+            <details>
+              <summary>Does it work with S3 or Cloudflare R2?</summary>
+              <p>Yes. Set <code>STORAGE_DRIVER=s3</code> and provide bucket, region, endpoint, keys and a public URL. MinIO and R2 work through the custom endpoint option.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section buy" id="buy">
+        <div class="container buy-card">
+          <div class="buy-glow"></div>
+          <span class="kicker">Ready to launch</span>
+          <h2>Own the platform. Keep the upside.</h2>
+          <p>One purchase. Unlimited client deployments. A complete membership business with the apps, admin and marketing assets already built.</p>
+          <div class="buy-actions">
+            <a class="btn btn-primary btn-lg" href="https://sellmycode.com" target="_blank" rel="noopener">View the listing on Sell My Code <span aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary btn-lg" href="#screenshots">Browse screenshots</a>
+          </div>
+          <div class="buy-meta">
+            <span>✓ Commercial license</span>
+            <span>✓ Postgres + SQLite</span>
+            <span>✓ Stripe + mock mode</span>
+            <span>✓ iOS + Android source</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="url(#footer-g)"/><defs><linearGradient id="footer-g" x1="4" y1="4" x2="36" y2="36"><stop stop-color="#FF4D67"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs><circle cx="20" cy="20" r="9.5" stroke="white" stroke-width="2.5"/><circle cx="20" cy="20" r="3.2" fill="white"/></svg>
+            </span>
+            <span>Orbit</span>
+          </a>
+          <p>White-label creator membership & content hub. Built with Expo, Next.js, Fastify and Prisma.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#quickstart">Quick start</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year">2026</span> Orbit. Commercial source-code kit.</span>
+        <span>Demo data, creators and artwork are fictional.</span>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">×</button>
+      <img id="lightbox-img" src="" alt="Screenshot preview" />
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
+
