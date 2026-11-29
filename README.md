@@ -5,8 +5,9 @@ This folder is a **standalone static marketing site** for the Orbit source kit. 
 ## What's inside
 
 - `index.html` — hero, features, product tour, six-screenshot gallery, tech stack, quick start, FAQ and buy CTA
-- `styles.css` — bespoke dark/coral theme, responsive down to small phones
-- `script.js` — mobile nav, lightbox, copy-to-clipboard and reveal-on-scroll
+- `demo.html` — dependency-free interactive demo: tier gating, mock checkout, PPV unlocks, polls, comments and a white-label switcher
+- `styles.css` / `demo.css` — bespoke dark/coral theme plus the demo app styles, responsive down to small phones
+- `script.js` / `demo.js` — mobile nav, lightbox, copy-to-clipboard, reveal-on-scroll and all demo interactions
 - `assets/` — the six 1600×900 marketing screenshots + OG image
 - `.nojekyll` — required so GitHub Pages serves the files as-is
 
@@ -55,3 +56,15 @@ python -m http.server 8080 --directory site
 ```
 
 Then open http://localhost:8080.
+
+## Interactive demo
+
+`demo.html` is a self-contained, client-side recreation of the member experience. It shares the site nav and brand, and includes:
+
+- Tier gating for Free / Supporter / VIP posts, with instant unlock after joining
+- A mock checkout with order summary, card fields, processing state and receipt
+- A separate pay-per-view unlock flow, comments, likes, polls, tips and (VIP) messages
+- A white-label switcher that rebrands the app name, URL and accent colours live
+- A reset button and toasts; no network requests, accounts or payments
+
+All demo state lives in memory, so a page reload returns to the free-member view.
